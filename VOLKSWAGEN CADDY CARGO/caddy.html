@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volkswagen Caddy Cargo - Fiche Technique &amp; Prix</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../Pages CSS/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-vw">
+            <div class="container">
+                <img src="../Logo/logo.png" alt="Logo Volkswagen" width="100" height="60" class="me-2">
+                <a class="navbar-brand" href="../Pages HTML/index.html"><strong>VW Tunisie</strong></a>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/commander.html">Commander</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <a href="../Pages HTML/index.html" class="btn btn-outline-secondary mb-3">&larr; Retour au catalogue</a>
+
+        <div class="row bg-white p-4 rounded shadow-sm">
+            <div class="col-md-6">
+                <figure>
+                    <img id="imagePrincipale" src="../VOLKSWAGEN CADDY CARGO/46643.webp" alt="Volkswagen Caddy Cargo" class="main-car-img">
+                </figure>
+                <div class="d-flex gap-2 mt-2">
+                    <img src="../VOLKSWAGEN CADDY CARGO/volkswagen-caddy-cargo-2.0-l-tdi-business-108149.webp" alt="Vue 1" class="thumb-img" onclick="changerImage('../VOLKSWAGEN CADDY CARGO/volkswagen-caddy-cargo-2.0-l-tdi-business-108149.webp')">
+                    <img src="../VOLKSWAGEN CADDY CARGO/volkswagen-caddy-cargo-2.0-l-tdi-business-108169.webp" alt="Vue 2" class="thumb-img" onclick="changerImage('../VOLKSWAGEN CADDY CARGO/volkswagen-caddy-cargo-2.0-l-tdi-business-108169.webp')">
+                    <img src="../VOLKSWAGEN CADDY CARGO/volkswagen-caddy-cargo-2.0-l-tdi-business-108205.webp" alt="Vue 3" class="thumb-img" onclick="changerImage('../VOLKSWAGEN CADDY CARGO/volkswagen-caddy-cargo-2.0-l-tdi-business-108205.webp')">
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <span class="badge bg-warning text-dark mb-2">Véhicule Utilitaire</span>
+                <h1 class="h2 fw-bold text-vw">Volkswagen Caddy Cargo 2.0 TDI</h1>
+                <p class="price-tag my-3">78 000 DT TTC</p>
+                
+                <h2 class="h5 fw-bold">Description générale</h2>
+                <p>Le <strong>Volkswagen Caddy Cargo</strong> est le partenaire idéal des entreprises et artisans tunisiens. Fiable, économique et ergonomique, il offre un volume de chargement optimisé de 3,1 m³ avec porte latérale coulissante et cloison de séparation intégrale.</p>
+
+                <ul>
+                    <li>Moteur 2.0 TDI réputé pour sa longévité et sa sobriété</li>
+                    <li>Porte latérale coulissante droite + portes arrière battantes</li>
+                    <li>Climatisation, direction assistée et Bluetooth</li>
+                    <li>Possibilité de financement leasing professionnel</li>
+                </ul>
+
+                <div class="d-flex gap-2 mt-4">
+                    <a href="../Pages HTML/commander.html?voiture=Caddy%20Cargo" class="btn btn-vw btn-lg">Commander cette voiture</a>
+                    <a href="../VOLKSWAGEN CADDY CARGO/Fiche Technique Volkswagen Caddy Cargo.pdf" download class="btn btn-outline-dark btn-lg">Fiche PDF</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="mt-5 bg-white p-4 rounded shadow-sm">
+            <h2 class="h4 text-vw mb-3">Fiche Technique Complète</h2>
+            <table class="table table-fiche">
+                <thead>
+                    <tr><th colspan="2" class="text-center bg-dark">Caractéristiques Techniques - Caddy Cargo</th></tr>
+                </thead>
+                <tbody>
+                    <tr><th>Motorisation</th><td>2.0 TDI Diesel</td></tr>
+                    <tr><th>Puissance fiscale</th><td>6 CV</td></tr>
+                    <tr><th>Puissance dynamique</th><td>102 ch DIN</td></tr>
+                    <tr><th>Boîte de vitesses</th><td>Manuelle à 6 rapports</td></tr>
+                    <tr><th>Volume utile</th><td>3.1 m³ (2 Euro-palettes)</td></tr>
+                    <tr><th>Charge utile</th><td>675 kg</td></tr>
+                    <tr><th>Consommation mixte</th><td>4.9 L / 100 km</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Volkswagen Tunisie - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../PAGES JS/script.js"></script>
+</body>
+</html>

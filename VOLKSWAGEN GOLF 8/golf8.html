@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volkswagen Golf 8 - Fiche Technique &amp; Prix</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../Pages CSS/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-vw">
+            <div class="container">
+                <img src="../Logo/logo.png" alt="Logo Volkswagen" width="100" height="60" class="me-2">
+                <a class="navbar-brand" href="../Pages HTML/index.html"><strong>VW Tunisie</strong></a>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/commander.html">Commander</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <a href="../Pages HTML/index.html" class="btn btn-outline-secondary mb-3">&larr; Retour au catalogue</a>
+
+        <div class="row bg-white p-4 rounded shadow-sm">
+            <!-- Colonne Images -->
+            <div class="col-md-6">
+                <figure>
+                    <img id="imagePrincipale" src="../VOLKSWAGEN GOLF 8/46688.webp" alt="Volkswagen Golf 8" class="main-car-img">
+                    <figcaption class="text-muted small mt-1">Cliquez sur une miniature pour agrandir la vue.</figcaption>
+                </figure>
+                <div class="d-flex gap-2 mt-2">
+                    <img src="../VOLKSWAGEN GOLF 8/volkswagen-golf-8-1.4-l-tsi-life-96604.webp" alt="Vue 1" class="thumb-img" onclick="changerImage('../VOLKSWAGEN GOLF 8/volkswagen-golf-8-1.4-l-tsi-life-96604.webp')">
+                    <img src="../VOLKSWAGEN GOLF 8/volkswagen-golf-8-1.4-l-tsi-life-96608.webp" alt="Vue 2" class="thumb-img" onclick="changerImage('../VOLKSWAGEN GOLF 8/volkswagen-golf-8-1.4-l-tsi-life-96608.webp')">
+                    <img src="../VOLKSWAGEN GOLF 8/volkswagen-golf-8-1.4-l-tsi-life-96628.webp" alt="Vue 3" class="thumb-img" onclick="changerImage('../VOLKSWAGEN GOLF 8/volkswagen-golf-8-1.4-l-tsi-life-96628.webp')">
+                </div>
+            </div>
+
+            <!-- Colonne Description Générale & Commande -->
+            <div class="col-md-6">
+                <span class="badge bg-primary mb-2">Compacte Premium</span>
+                <h1 class="h2 fw-bold text-vw">Volkswagen Golf 8 Life Plus</h1>
+                <p class="price-tag my-3">118 000 DT TTC</p>
+                
+                <h2 class="h5 fw-bold">Description générale</h2>
+                <p>La <strong>Volkswagen Golf 8</strong> redéfinit les standards de la berline compacte. Dotée d'un poste de conduite entièrement numérique (Digital Cockpit Pro), d'un éclairage LED performant et d'un moteur essence 1.4 TSI souple et économique, elle offre un agrément de conduite exceptionnel aussi bien en ville que sur autoroute.</p>
+
+                <ul>
+                    <li>Écran tactile multimédia 10 pouces avec App-Connect</li>
+                    <li>Climatisation automatique Climatronic 3 zones</li>
+                    <li>Aide au stationnement avant et arrière + Caméra de recul</li>
+                    <li>Garantie constructeur : 3 ans ou 100 000 km</li>
+                </ul>
+
+                <div class="d-flex gap-2 mt-4">
+                    <a href="../Pages HTML/commander.html" class="btn btn-vw btn-lg">Commander cette voiture</a>
+                    <a href="../VOLKSWAGEN GOLF 8/Fiche Technique Volkswagen Golf 8.pdf" download class="btn btn-outline-dark btn-lg">Fiche PDF</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tableau Fiche Technique -->
+        <section class="mt-5 bg-white p-4 rounded shadow-sm">
+            <h2 class="h4 text-vw mb-3">Fiche Technique Complète</h2>
+            <table class="table table-fiche">
+                <thead>
+                    <tr>
+                        <th colspan="2" class="text-center bg-dark">Caractéristiques Techniques - Golf 8</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><th>Motorisation</th><td>1.4 TSI Essence Turbo</td></tr>
+                    <tr><th>Puissance fiscale</th><td>8 CV</td></tr>
+                    <tr><th>Puissance dynamique</th><td>150 ch DIN</td></tr>
+                    <tr><th>Boîte de vitesses</th><td>Automatique à 8 rapports</td></tr>
+                    <tr><th>Consommation mixte</th><td>5.8 L / 100 km</td></tr>
+                    <tr><th>Vitesse maximale</th><td>216 km/h</td></tr>
+                    <tr><th>Volume du coffre</th><td>380 Litres</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Volkswagen Tunisie - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../PAGES JS/script.js"></script>
+</body>
+</html>

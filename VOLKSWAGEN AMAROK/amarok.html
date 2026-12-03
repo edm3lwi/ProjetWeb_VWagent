@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volkswagen Amarok - Fiche Technique &amp; Prix</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../Pages CSS/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-vw">
+            <div class="container">
+                <img src="../Logo/logo.png" alt="Logo Volkswagen" width="100" height="60" class="me-2">
+                <a class="navbar-brand" href="../Pages HTML/index.html"><strong>VW Tunisie</strong></a>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/commander.html">Commander</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <a href="../Pages HTML/index.html" class="btn btn-outline-secondary mb-3">&larr; Retour au catalogue</a>
+
+        <div class="row bg-white p-4 rounded shadow-sm">
+            <div class="col-md-6">
+                <figure>
+                    <img id="imagePrincipale" src="../VOLKSWAGEN AMAROK/47067.webp" alt="Volkswagen Amarok" class="main-car-img">
+                </figure>
+                <div class="d-flex gap-2 mt-2">
+                    <img src="../VOLKSWAGEN AMAROK/volkswagen-amarok-2.0-l-tdi-4x4-bva-aventura-double-cabine-80084.webp" alt="Vue 1" class="thumb-img" onclick="changerImage('../VOLKSWAGEN AMAROK/volkswagen-amarok-2.0-l-tdi-4x4-bva-aventura-double-cabine-80084.webp')">
+                        <img src="../VOLKSWAGEN AMAROK/volkswagen-amarok-2.0-l-tdi-4x4-bva-aventura-double-cabine-80111.webp" alt="Vue 2" class="thumb-img" onclick="changerImage('../VOLKSWAGEN AMAROK/volkswagen-amarok-2.0-l-tdi-4x4-bva-aventura-double-cabine-80111.webp')">
+                        <img src="../VOLKSWAGEN AMAROK/volkswagen-amarok-2.0-l-tdi-4x4-bva-aventura-double-cabine-80162.webp" alt="Vue 3" class="thumb-img" onclick="changerImage('../VOLKSWAGEN AMAROK/volkswagen-amarok-2.0-l-tdi-4x4-bva-aventura-double-cabine-80162.webp')">
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <span class="badge bg-dark mb-2">Pick-up Double Cabine 4x4</span>
+                <h1 class="h2 fw-bold text-vw">Volkswagen Amarok Aventura</h1>
+                <p class="price-tag my-3">195 000 DT TTC</p>
+                
+                <h2 class="h5 fw-bold">Description générale</h2>
+                <p>Robuste sur tous les terrains et raffiné comme un SUV haut de gamme, le <strong>Volkswagen Amarok</strong> est conçu pour les professionnels exigeants et les amateurs d'aventure. Sa transmission intégrale 4MOTION et son couple de 500 Nm garantissent une capacité de franchissement et de remorquage remarquable.</p>
+
+                <ul>
+                    <li>Transmission intégrale 4MOTION avec blocage de différentiel</li>
+                    <li>Écran vertical multimédia 12 pouces</li>
+                    <li>Sellerie cuir et sièges avant chauffants électriques</li>
+                    <li>Capacité de charge utile supérieure à 1 tonne</li>
+                </ul>
+
+                <div class="d-flex gap-2 mt-4">
+                    <a href="../Pages HTML/commander.html" class="btn btn-vw btn-lg">Commander cette voiture</a>
+                    <a href="../VOLKSWAGEN AMAROK/Fiche Technique Volkswagen Amarok.pdf" download class="btn btn-outline-dark btn-lg">Fiche PDF</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="mt-5 bg-white p-4 rounded shadow-sm">
+            <h2 class="h4 text-vw mb-3">Fiche Technique Complète</h2>
+            <table class="table table-fiche">
+                <thead>
+                    <tr><th colspan="2" class="text-center bg-dark">Caractéristiques Techniques - Amarok</th></tr>
+                </thead>
+                <tbody>
+                    <tr><th>Motorisation</th><td>2.0 BiTDI Diesel</td></tr>
+                    <tr><th>Puissance fiscale</th><td>9 CV</td></tr>
+                    <tr><th>Puissance dynamique</th><td>205 ch DIN (500 Nm)</td></tr>
+                    <tr><th>Boîte de vitesses</th><td>Automatique à 10 rapports</td></tr>
+                    <tr><th>Transmission</th><td>4x4 (4MOTION)</td></tr>
+                    <tr><th>Consommation mixte</th><td>8.1 L / 100 km</td></tr>
+                    <tr><th>Capacité de remorquage</th><td>3 500 kg</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Volkswagen Tunisie - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../PAGES JS/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volkswagen Tiguan - Fiche Technique &amp; Prix</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../Pages CSS/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-vw">
+            <div class="container">
+                <img src="../Logo/logo.png" alt="Logo Volkswagen" width="100" height="60" class="me-2">
+                <a class="navbar-brand" href="../Pages HTML/index.html"><strong>VW Tunisie</strong></a>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/commander.html">Commander</a></li>
+                        <li class="nav-item"><a class="nav-link" href="../Pages HTML/qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <a href="index.html" class="btn btn-outline-secondary mb-3">&larr; Retour au catalogue</a>
+
+        <div class="row bg-white p-4 rounded shadow-sm">
+            <div class="col-md-6">
+                <figure>
+                    <img id="imagePrincipale" src="../VOLKSWAGEN TIGUAN/47232.webp" alt="Volkswagen Tiguan" class="main-car-img">
+                </figure>
+                <div class="d-flex gap-2 mt-2">
+                    <img src="../VOLKSWAGEN TIGUAN/volkswagen-tiguan-1.4-l-tsi-exclusive-98251.webp" alt="Vue 1" class="thumb-img" onclick="changerImage('../VOLKSWAGEN TIGUAN/volkswagen-tiguan-1.4-l-tsi-exclusive-98251.webp')">
+                    <img src="../VOLKSWAGEN TIGUAN/volkswagen-tiguan-1.4-l-tsi-life-87915.webp" alt="Vue 2" class="thumb-img" onclick="changerImage('../VOLKSWAGEN TIGUAN/volkswagen-tiguan-1.4-l-tsi-life-87915.webp')">
+                    <img src="../VOLKSWAGEN TIGUAN/volkswagen-tiguan-1.4-l-tsi-r-line-87991.webp" alt="Vue 3" class="thumb-img" onclick="changerImage('../VOLKSWAGEN TIGUAN/volkswagen-tiguan-1.4-l-tsi-r-line-87991.webp')">
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <span class="badge bg-success mb-2">SUV Familial</span>
+                <h1 class="h2 fw-bold text-vw">Volkswagen Tiguan R-Line</h1>
+                <p class="price-tag my-3">165 000 DT TTC</p>
+                
+                <h2 class="h5 fw-bold">Description générale</h2>
+                <p>Le <strong>Volkswagen Tiguan</strong> allie polyvalence familiale, allure athlétique et technologies de pointe. Avec son habitacle spacieux, son toit ouvrant panoramique et sa boîte automatique DSG ultra-réactive, il s'impose comme la référence des SUV en Tunisie.</p>
+
+                <ul>
+                    <li>Jantes alliage 19 pouces Valencia</li>
+                    <li>Toit ouvrant panoramique électrique</li>
+                    <li>Projecteurs IQ.LIGHT - Matrix LED</li>
+                    <li>Coffre spacieux de 615 litres avec ouverture électrique</li>
+                </ul>
+
+                <div class="d-flex gap-2 mt-4">
+                    <a href="../Pages HTML/commander.html" class="btn btn-vw btn-lg">Commander cette voiture</a>
+                    <a href="../VOLKSWAGEN TIGUAN/Fiche Technique Volkswagen Tiguan.pdf" download class="btn btn-outline-dark btn-lg">Fiche PDF</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="mt-5 bg-white p-4 rounded shadow-sm">
+            <h2 class="h4 text-vw mb-3">Fiche Technique Complète</h2>
+            <table class="table table-fiche">
+                <thead>
+                    <tr><th colspan="2" class="text-center bg-dark">Caractéristiques Techniques - Tiguan</th></tr>
+                </thead>
+                <tbody>
+                    <tr><th>Motorisation</th><td>1.4 TSI Essence</td></tr>
+                    <tr><th>Puissance fiscale</th><td>8 CV</td></tr>
+                    <tr><th>Puissance dynamique</th><td>150 ch DIN</td></tr>
+                    <tr><th>Boîte de vitesses</th><td>Automatique DSG 6 rapports</td></tr>
+                    <tr><th>Consommation mixte</th><td>6.4 L / 100 km</td></tr>
+                    <tr><th>Vitesse maximale</th><td>202 km/h</td></tr>
+                    <tr><th>Volume du coffre</th><td>615 Litres</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Volkswagen Tunisie - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../PAGES JS/script.js"></script>
+</body>
+</html>

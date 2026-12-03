@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commander votre Volkswagen - Bon de Commande</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../Pages CSS/style.css">
+</head>
+<body onload="chargerModeleDepuisURL()">
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-vw">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><strong>VW Tunisie</strong></a>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="commander.html">Commander</a></li>
+                        <li class="nav-item"><a class="nav-link" href="qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 bg-white p-4 p-md-5 rounded shadow-sm">
+                <h1 class="h2 fw-bold text-vw mb-2">Formulaire de Commande Véhicule</h1>
+                <p class="text-muted mb-4">Remplissez ce formulaire pour réserver votre Volkswagen neuve. Un conseiller commercial vous contactera sous 24h.</p>
+
+                <!-- Zones de messages JS -->
+                <div id="erreursFormulaire" class="text-danger fw-bold mb-3"></div>
+                <div id="succesFormulaire" class="alert alert-success" role="alert" style="display: block;"></div>
+
+                <form id="formCommande" onsubmit="return validerCommande(event)">
+                    
+                    <!-- Groupe 1 : Informations personnelles -->
+                    <fieldset class="border p-3 rounded mb-4">
+                        <legend class="float-none w-auto px-2 h5 text-vw">1. Informations du Client</legend>
+                        
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="nom" class="form-label">Nom et Prénom *</label>
+                                <input type="text" id="nom" name="nom" class="form-control" placeholder="Ex: Ahmed Ben Ali" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="cin" class="form-label">Numéro CIN / Passeport *</label>
+                                <input type="text" id="cin" name="cin" class="form-control" maxlength="8" placeholder="8 chiffres" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="telephone" class="form-label">Téléphone Mobile *</label>
+                                <input type="tel" id="telephone" name="telephone" class="form-control" maxlength="8" placeholder="Ex: 22123456" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Adresse E-mail *</label>
+                                <input type="email" id="email" name="email" class="form-control" placeholder="client@exemple.tn" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="gouvernorat" class="form-label">Gouvernorat / Agence</label>
+                                <select id="gouvernorat" name="gouvernorat" class="form-select">
+                                    <option value="Tunis">Grand Tunis (Charguia)</option>
+                                    <option value="Bizerte">Bizerte</option>
+                                    <option value="Beja">Béja</option>
+                                    <option value="Sousse">Sousse</option>
+                                    <option value="Sfax">Sfax</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="dateLivraison" class="form-label">Date de livraison souhaitée</label>
+                                <input type="date" id="dateLivraison" name="dateLivraison" class="form-control">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Groupe 2 : Configuration du véhicule -->
+                    <fieldset class="border p-3 rounded mb-4">
+                        <legend class="float-none w-auto px-2 h5 text-vw">2. Configuration du Véhicule</legend>
+                        
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="modele" class="form-label">Modèle choisi *</label>
+                                <select id="modele" name="modele" class="form-select" onchange="calculerTotal()" required>
+                                    <option value="">-- Sélectionner un modèle --</option>
+                                    <option value="Golf 8">Volkswagen Golf 8 (118 000 DT)</option>
+                                    <option value="Tiguan">Volkswagen Tiguan (165 000 DT)</option>
+                                    <option value="Virtus">Volkswagen Virtus (89 000 DT)</option>
+                                    <option value="Amarok">Volkswagen Amarok (195 000 DT)</option>
+                                    <option value="Caddy Cargo">Volkswagen Caddy Cargo (78 000 DT)</option>
+                                </select>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="couleur" class="form-label">Couleur extérieure</label>
+                                <select id="couleur" name="couleur" class="form-select">
+                                    <option value="Blanc Pur">Blanc Pur (Standard)</option>
+                                    <option value="Noir Intense">Noir Intense Nacré</option>
+                                    <option value="Gris Reflet Argent">Gris Reflet d'Argent</option>
+                                    <option value="Bleu Atlantique">Bleu Atlantique Métallisé</option>
+                                </select>
+                            </div>
+
+                            <!-- Boutons Radio : Mode de financement -->
+                            <div class="col-12">
+                                <label class="form-label d-block">Mode de financement :</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="paiement" id="comptant" value="comptant" checked>
+                                    <label class="form-check-label" for="comptant">Paiement Comptant</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="paiement" id="credit" value="credit">
+                                    <label class="form-check-label" for="credit">Crédit Bancaire</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="paiement" id="leasing" value="leasing">
+                                    <label class="form-check-label" for="leasing">Leasing (Société)</label>
+                                </div>
+                            </div>
+
+                            <!-- Cases à cocher : Options supplémentaires -->
+                            <div class="col-12">
+                                <label class="form-label d-block">Options supplémentaires :</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" name="options" id="optGarantie" value="3500" onchange="calculerTotal()">
+                                    <label class="form-check-label" for="optGarantie">Extension de garantie +2 ans (+ 3 500 DT)</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" name="options" id="optEntretien" value="2800" onchange="calculerTotal()">
+                                    <label class="form-check-label" for="optEntretien">Contrat d'entretien 60 000 km (+ 2 800 DT)</label>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="remarques" class="form-label">Remarques ou demande d'essai routier :</label>
+                                <textarea id="remarques" name="remarques" rows="3" class="form-control" placeholder="Précisez si vous souhaitez un essai routier..."></textarea>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Estimation du prix total -->
+                    <div class="alert alert-secondary d-flex justify-content-between align-items-center">
+                        <span class="h5 mb-0">Estimation totale TTC :</span>
+                        <span id="prixTotal" class="price-tag mb-0">0 DT</span>
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <button type="submit" class="btn btn-vw btn-lg">Envoyer ma commande</button>
+                        <button type="reset" class="btn btn-outline-secondary btn-lg" onclick="setTimeout(calculerTotal, 50)">Réinitialiser</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Volkswagen Tunisie - Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../PAGES JS/script.js"></script>
+</body>
+</html>

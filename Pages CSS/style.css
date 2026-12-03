@@ -1,0 +1,107 @@
+/* Mise en forme générale inspirée d'Automobile.tn */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #212529;
+    margin: 0;
+    padding: 0;
+}
+
+/* Couleur officielle Volkswagen */
+.bg-vw {
+    background-color: #001e50 !important;
+}
+
+.text-vw {
+    color: #001e50 !important;
+}
+
+.btn-vw {
+    background-color: #001e50;
+    color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-vw:hover {
+    background-color: #00437a;
+    color: white;
+}
+
+/* Bannière d'accueil */
+.hero-banner {
+    background: linear-gradient(rgba(0, 30, 80, 0.85), rgba(0, 30, 80, 0.7)), url('../VOLKSWAGEN GOLF 8/1.jpg') center/cover;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    border-bottom: 4px solid #00b0f0;
+}
+
+/* Cartes des voitures (Style Automobile.tn) */
+.car-card {
+    background: white;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.car-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.price-tag {
+    color: #d90429;
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+/* Tableaux de fiches techniques */
+.table-fiche th {
+    background-color: #001e50;
+    color: white;
+    width: 40%;
+}
+
+.table-fiche td, .table-fiche th {
+    padding: 12px;
+    border: 1px solid #dee2e6;
+}
+
+/* Galerie d'images sur la page profil */
+.main-car-img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 2px solid #001e50;
+}
+
+.thumb-img {
+    width: 90px;
+    height: 65px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 4px;
+}
+
+.thumb-img:hover {
+    border-color: #00b0f0;
+}
+
+/* Pied de page */
+footer {
+    background-color: #001e50;
+    color: white;
+    padding: 30px 0;
+    margin-top: 50px;
+}

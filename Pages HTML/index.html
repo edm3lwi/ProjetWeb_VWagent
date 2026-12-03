@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volkswagen Tunisie - Catalogue &amp; Prix du Neuf</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Notre feuille de style externe -->
+    <link rel="stylesheet" href="../Pages CSS/style.css">
+</head>
+<body>
+
+    <!-- En-tête et Barre de navigation sémantique -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-vw">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="../Pages HTML/index.html">
+                    <img src="../Logo/logo.png" alt="Logo Volkswagen" width="100" height="60" class="me-2">
+                    <strong>VW Tunisie</strong>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="index.html">Accueil &amp; Modèles</a></li>
+                        <li class="nav-item"><a class="nav-link" href="commander.html">Commander en ligne</a></li>
+                        <li class="nav-item"><a class="nav-link" href="qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Bannière principale -->
+    <section class="hero-banner">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Catalogue Volkswagen Neuf en Tunisie</h1>
+            <p class="lead">Découvrez nos modèles disponibles, consultez les fiches techniques détaillées et réservez votre véhicule en ligne.</p>
+            <a href="#catalogue" class="btn btn-light btn-lg mt-2 fw-bold text-vw">Explorer la gamme</a>
+        </div>
+    </section>
+
+    <!-- Contenu principal -->
+    <main class="container my-5" id="catalogue">
+        
+       
+        <div class="card p-3 mb-4 shadow-sm">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h2 class="h4 mb-0 text-vw">Nos modèles disponibles (5)</h2>
+                </div>
+                <div class="col-md-6 text-md-end mt-2 mt-md-0">
+                    <label for="filtreCategorie" class="me-2 fw-bold">Filtrer par catégorie :</label>
+                    <select id="filtreCategorie" class="form-select d-inline-block w-auto" onchange="filtrerVoitures()">
+                        <option value="tous">Tous les modèles</option>
+                        <option value="berline">Citadines &amp; Berlines</option>
+                        <option value="suv">SUV &amp; Pick-up</option>
+                        <option value="utilitaire">Utilitaires</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="row g-4">
+            
+            <!-- 1. Volkswagen Golf 8 -->
+            <article class="col-md-4 carte-item" data-categorie="berline">
+                <div class="car-card shadow-sm d-flex flex-column">
+                    <img src="../VOLKSWAGEN GOLF 8/46688.webp" alt="Volkswagen Golf 8">
+                    <div class="p-3 flex-grow-1 d-flex flex-column">
+                        <span class="badge bg-primary w-25 mb-2">Compacte</span>
+                        <h3 class="h5 fw-bold">Volkswagen Golf 8</h3>
+                        <p class="text-muted small">1.4 TSI 150 ch • Boîte Automatique • 8 CV</p>
+                        <p class="price-tag mt-auto">À partir de 118 000 DT</p>
+                        <div class="d-grid gap-2 mt-2">
+                            <a href="../VOLKSWAGEN GOLF 8/golf8.html" class="btn btn-vw">Voir profil &amp; fiche technique</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 2. Volkswagen Tiguan -->
+            <article class="col-md-4 carte-item" data-categorie="suv">
+                <div class="car-card shadow-sm d-flex flex-column">
+                    <img src="../VOLKSWAGEN TIGUAN/47232.webp" alt="Volkswagen Tiguan">
+                    <div class="p-3 flex-grow-1 d-flex flex-column">
+                        <span class="badge bg-success w-25 mb-2">SUV</span>
+                        <h3 class="h5 fw-bold">Volkswagen Tiguan</h3>
+                        <p class="text-muted small">1.4 TSI 150 ch DSG • Finition R-Line • 8 CV</p>
+                        <p class="price-tag mt-auto">À partir de 165 000 DT</p>
+                        <div class="d-grid gap-2 mt-2">
+                            <a href="../VOLKSWAGEN TIGUAN/tiguan.html" class="btn btn-vw">Voir profil &amp; fiche technique</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 3. Volkswagen Virtus -->
+            <article class="col-md-4 carte-item" data-categorie="berline">
+                <div class="car-card shadow-sm d-flex flex-column">
+                    <img src="../VOLKSWAGEN VIRTUS/46905.webp" alt="Volkswagen Virtus">
+                    <div class="p-3 flex-grow-1 d-flex flex-column">
+                        <span class="badge bg-primary w-25 mb-2">Berline</span>
+                        <h3 class="h5 fw-bold">Volkswagen Virtus</h3>
+                        <p class="text-muted small">1.0 TSI 115 ch • Boîte Automatique • 6 CV</p>
+                        <p class="price-tag mt-auto">À partir de 89 000 DT</p>
+                        <div class="d-grid gap-2 mt-2">
+                            <a href="../VOLKSWAGEN VIRTUS/virtus.html" class="btn btn-vw">Voir profil &amp; fiche technique</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 4. Volkswagen Amarok -->
+            <article class="col-md-4 carte-item" data-categorie="suv">
+                <div class="car-card shadow-sm d-flex flex-column">
+                    <img src="../VOLKSWAGEN AMAROK/47067.webp" alt="Volkswagen Amarok">
+                    <div class="p-3 flex-grow-1 d-flex flex-column">
+                        <span class="badge bg-dark w-25 mb-2">Pick-up 4x4</span>
+                        <h3 class="h5 fw-bold">Volkswagen Amarok</h3>
+                        <p class="text-muted small">2.0 BiTDI 205 ch • 4MOTION • 9 CV</p>
+                        <p class="price-tag mt-auto">À partir de 195 000 DT</p>
+                        <div class="d-grid gap-2 mt-2">
+                            <a href="../VOLKSWAGEN AMAROK/amarok.html" class="btn btn-vw">Voir profil &amp; fiche technique</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- 5. Volkswagen Caddy Cargo -->
+            <article class="col-md-4 carte-item" data-categorie="utilitaire">
+                <div class="car-card shadow-sm d-flex flex-column">
+                    <img src="../VOLKSWAGEN CADDY CARGO/46643.webp" alt="Volkswagen Caddy Cargo">
+                    <div class="p-3 flex-grow-1 d-flex flex-column">
+                        <span class="badge bg-warning text-dark w-25 mb-2">Utilitaire</span>
+                        <h3 class="h5 fw-bold">Volkswagen Caddy Cargo</h3>
+                        <p class="text-muted small">2.0 TDI 102 ch • Boîte Manuelle • 6 CV</p>
+                        <p class="price-tag mt-auto">À partir de 78 000 DT</p>
+                        <div class="d-grid gap-2 mt-2">
+                            <a href="../VOLKSWAGEN CADDY CARGO/caddy.html" class="btn btn-vw">Voir profil &amp; fiche technique</a>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <section class="mt-5 p-4 bg-white rounded shadow-sm">
+            <h2 class="h4 text-vw mb-3">Présentation de la gamme Volkswagen</h2>
+            <div class="row align-items-center">
+                <div class="col-md-7">
+                    <video controls width="100%" poster="../Images/maxresdefault.jpg" class="rounded">
+                        <source src="../Videos/The new Volkswagen GTI Clubsport ft. Benny Leuchter _ Volkswagen.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la lecture vidéo HTML5.
+                    </video>
+                </div>
+                <div class="col-md-5 mt-3 mt-md-0">
+                    <h3 class="h5">L'innovation allemande au service de votre conduite</h3>
+                    <p>Chaque véhicule Volkswagen est conçu pour offrir sécurité, confort et performance sur les routes tunisiennes. Téléchargez notre grille tarifaire complète ci-dessous.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <div class="container text-center">
+            <p class="mb-1">&copy; 2026 Volkswagen Tunisie - Concessionnaire Agréé. Tous droits réservés.</p>
+            <small>Projet Développement Web Côté Client - 1ère année TI (ISET Béja)</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../PAGES JS/script.js"></script>
+</body>
+</html>
